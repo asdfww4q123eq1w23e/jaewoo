@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28 08:23",
-  "updatedAtIso": "2026-12-28T08:23:17+09:00",
-  "asOfDate": "2026-12-25",
+  "updatedAt": "2026-12-29 08:30",
+  "updatedAtIso": "2026-12-29T08:30:38+09:00",
+  "asOfDate": "2026-12-29",
   "sourceLabel": "3종 다중출처 자동",
   "bubble": 36.16,
   "per": 31.4,
   "perMedian": 25.91,
   "schdDiv": 1.057,
-  "schdPrice": 34.82,
+  "schdPrice": 34.93,
   "schdOverride": null,
   "sources": {
     "bubble": {
@@ -24,7 +24,7 @@
     "schd": {
       "status": "auto",
       "label": "Yahoo Finance 직접계산",
-      "note": "TTM 배당 4회 ($1.0570 ÷ $34.82)"
+      "note": "TTM 배당 4회 ($1.0570 ÷ $34.93)"
     }
   }
 }
